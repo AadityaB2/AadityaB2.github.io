@@ -3,359 +3,317 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aaditya Balasubramanian | Cricket Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Aaditya Balasubramanian</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+:root{--text:#333;--text-muted:#666;--link:#0066cc;--link-hover:#004499;--border:#ddd;--bg:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.6;color:var(--text);background:var(--bg);margin:0;padding:0}
+.layout{display:flex;flex-direction:row;min-height:100vh;max-width:1400px;margin:0 auto}
+.content-column{flex:1;min-width:0;padding:2rem 2.5rem 3rem}
+.sidebar{width:460px;flex-shrink:0;padding:2rem 2rem 3rem;position:sticky;top:0;height:fit-content;max-height:100vh;border-right:1px solid var(--border);box-sizing:border-box;overflow-y:auto}
+.header{text-align:center;margin-bottom:1.5rem}
+.name{font-family:'Libre Baskerville',Georgia,serif;font-size:1.5rem;font-weight:700;margin-bottom:0.25rem;line-height:1.3}
+.subtitle{font-size:0.95rem;color:var(--text-muted);margin-bottom:1rem}
+.profile-pic{width:100%;max-width:100%;aspect-ratio:1;height:auto;border-radius:50%;object-fit:cover;object-position:top;margin:0 auto 0.5rem;display:block}
+.location{font-size:0.95rem;color:var(--text-muted)}
+.nav{padding-top:1rem;border-top:1px solid var(--border)}
+.nav ul{list-style:none}
+.nav li{margin-bottom:0.5rem}
+.nav a{color:var(--text);text-decoration:none;font-weight:600}
+.nav a:hover,.nav a.active{color:var(--link)}
+.main{margin-bottom:2.5rem}
+.section-title{font-family:'Libre Baskerville',Georgia,serif;font-size:1.25rem;font-weight:700;margin-bottom:1rem;color:var(--text)}
+.content{margin-bottom:2rem}
+.content p{margin-bottom:0.75rem}
+.content p:last-child{margin-bottom:0}
+.edu-item{margin-bottom:1.5rem}
+.edu-item:last-child{margin-bottom:0}
+.edu-item h3{font-size:1.05rem;font-weight:600;margin-bottom:0.25rem}
+.edu-item .degree{font-weight:600;color:var(--text)}
+.edu-item .meta,.edu-item .coursework{font-size:0.95rem;color:var(--text-muted)}
+.exp-item{margin-bottom:1.5rem}
+.exp-item:last-child{margin-bottom:0}
+.exp-date{font-size:0.9rem;color:var(--text-muted);margin-bottom:0.2rem}
+.exp-item h3{font-size:1.05rem;font-weight:600;margin-bottom:0.4rem}
+.exp-item ul{margin-left:1.25rem;margin-bottom:0}
+.exp-item li{margin-bottom:0.25rem}
+.project-item{margin-bottom:1.5rem}
+.project-item:last-child{margin-bottom:0}
+.project-item h3{font-size:1.05rem;font-weight:600;margin-bottom:0.35rem}
+.project-item p{margin-bottom:0.35rem}
+.project-item .tags{font-size:0.9rem;color:var(--text-muted)}
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+.stat-box { background: #f9f9f9; padding: 1rem; border-radius: 8px; border: 1px solid var(--border); }
+.stat-box h4 { margin-bottom: 0.5rem; }
+.stat-box .meta { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem; }
+.videos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+.video-container { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.08); background: #000; display: flex; align-items: center; justify-content: center; aspect-ratio: 9/16; }
+.video-container video { width: 100%; height: 100%; object-fit: cover; }
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;color:var(--link-hover)}
+.footer a{color:var(--link)}
+.footer{padding-top:1.5rem;border-top:1px solid var(--border);text-align:center;font-size:0.95rem;color:var(--text-muted)}
+.footer p{margin-bottom:0.4rem}
+.footer .links{margin-bottom:0.5rem}
+.footer .links a{color:var(--link)}
+@media (max-width:900px){
+.layout{flex-direction:column}
+.sidebar{width:100%;max-height:none;position:static;border-right:none;border-top:1px solid var(--border);padding:1.5rem 2rem;order:-1}
+.content-column{padding:1.5rem 1.5rem 2rem}
+.nav ul{display:flex;flex-wrap:wrap;gap:1rem}
+.nav li{margin-bottom:0}
+}
+    </style>
 </head>
 <body>
-    <div class="theme-toggle">
-        <button id="theme-toggle-btn">
-            <i class="fas fa-moon dark-icon"></i>
-            <i class="fas fa-sun light-icon"></i>
-        </button>
+    <div class="layout">
+        <aside class="sidebar">            
+            <header class="header">
+                <h1 class="name">Aaditya Balasubramanian</h1>
+                <p class="subtitle">Left-Arm Spinner & Right-Handed Batsman</p>
+                <img src="Main_photo.jpg" alt="Aaditya Balasubramanian" class="profile-pic">
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu, India</p>
+                <p class="location" style="margin-top: 0.25rem;"><i class="fas fa-phone"></i> +91 89399 15512</p>
+                <p class="location" style="margin-top: 0.25rem;"><i class="fas fa-envelope"></i> <a href="mailto:aadi.ckt@gmail.com" style="color: inherit;">aadi.ckt@gmail.com</a></p>
+            </header>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#about" class="active">About</a></li>
+                    <li><a href="#highlights">Highlights</a></li>
+                    <li><a href="#background">Cricket Background</a></li>
+                    <li><a href="#performance">Performance Stats</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="content-column">
+    <main class="main">
+        <section id="about">
+            <h2 class="section-title">About</h2>
+            <div class="content">
+                <p>I am a dedicated <strong>Left-Arm Spinner</strong> and <strong>Right-Handed Batsman</strong> from Chennai. I have represented the Tamil Nadu State team across multiple age categories, including Under-16, Under-19, and Under-23. I have also been selected for the National Cricket Academy twice, demonstrating my commitment and consistency at the national level.</p>
+            </div>
+        </section>
+
+        <section id="highlights">
+            <h2 class="section-title">Key Highlights</h2>
+            <div class="content">
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">Selected for the National Cricket Academy twice (U-16 & U-19)</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">Represented the Tamil Nadu State team in the Under-23, Under-19, and Under-16 categories</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">Representing the Lyca Kovai Kings in the 2025-26 TNPL</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <p class="exp-date" style="margin-bottom: 0.25rem; font-weight: 600; color: var(--link);">2022</p>
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">TNCA - Raman Award for Deserving Young Cricketer</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="background">
+            <h2 class="section-title">Cricket Background</h2>
+            <div class="content">
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <p class="exp-date" style="margin-bottom: 0.25rem; font-weight: 600; color: var(--link);">2023 - 2024</p>
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">Tamil Nadu Cricket Association (TNCA) - Under-23</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <p class="exp-date" style="margin-bottom: 0.25rem; font-weight: 600; color: var(--link);">2022 - 2023</p>
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">Represented Madras University in the All-India Trophy</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <p class="exp-date" style="margin-bottom: 0.25rem; font-weight: 600; color: var(--link);">2021 - 2022</p>
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">National Cricket Academy (NCA) - Under-19</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <p class="exp-date" style="margin-bottom: 0.25rem; font-weight: 600; color: var(--link);">2018 - 2022</p>
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">Tamil Nadu Cricket Association (TNCA) - Under-19 & Under-16</h3>
+                </div>
+                <div class="bg-box" style="background: #f9f9f9; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1rem;">
+                    <p class="exp-date" style="margin-bottom: 0.25rem; font-weight: 600; color: var(--link);">2018 - 2019</p>
+                    <h3 style="font-size: 1.05rem; font-weight: 600;">National Cricket Academy (NCA) - Under-16</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="performance">
+            <h2 class="section-title">Performance Stats (League & State)</h2>
+            <div class="content stats-grid">
+                <div class="stat-box">
+                    <h4>First Division (Vijay CC)</h4>
+                    <p class="meta">2026</p>
+                    <p>6 Matches, <strong>20 Wickets</strong></p>
+                </div>
+                <div class="stat-box">
+                    <h4>First Division (MRC A)</h4>
+                    <p class="meta">2025 - 2026</p>
+                    <p>10 Matches, <strong>20 Wickets</strong></p>
+                    <p class="meta" style="margin-top: 0.5rem; color: #d35400;">Season Winners!</p>
+                </div>
+                <div class="stat-box">
+                    <h4>1st Division League, TNCA (UFCC)</h4>
+                    <p class="meta">2023 - 2024</p>
+                    <p>10 Matches, <strong>39 Wickets</strong></p>
+                    <p class="meta" style="margin-top: 0.5rem;">1 six-wicket haul, 1 five-wicket haul</p>
+                </div>
+                <div class="stat-box">
+                    <h4>1st Division League, TNCA (MCC)</h4>
+                    <p class="meta">2022 - 2023</p>
+                    <p>8 Matches, <strong>29 Wickets</strong></p>
+                    <p class="meta" style="margin-top: 0.5rem;">1 seven-wicket haul, 1 five-wicket haul</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Cooch Behar Trophy (BCCI) - U-19</h4>
+                    <p class="meta">2021 - 2022</p>
+                    <p>5 Matches, <strong>20 Wickets</strong></p>
+                    <p class="meta" style="margin-top: 0.5rem;">Selected for the NCA</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Vijay Merchant Trophy (BCCI) - U-16</h4>
+                    <p class="meta">2018 - 2019</p>
+                    <p>7 Matches, <strong>40 Wickets</strong></p>
+                    <p class="meta" style="margin-top: 0.5rem;">2nd highest wicket-taker, selected for the NCA</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="videos">
+            <h2 class="section-title">Videos</h2>
+            <div class="content videos-grid">
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-32-26.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-33-11.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-33-38.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-33-43.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-34-25.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-35-43.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-38-00.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-38-28.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-38-57.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-39-33.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-39-43.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="video-container" style="margin-bottom: 1.5rem;">
+                    <video width="100%" controls preload="metadata">
+                        <source src="videos/VIDEO-2026-07-22-02-40-39.mp4#t=0.001" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Contact: +91 89399 15512 &middot; <a href="mailto:aadi.ckt@gmail.com">aadi.ckt@gmail.com</a></p>
+        <p>&copy; <span id="current-year">2026</span> Aaditya Balasubramanian. All rights reserved.</p>
+    </footer>
+        </div>
     </div>
 
-    <header>
-        <div class="container header-content">
-            <div class="profile-info">
-                <h1>AADITYA BALASUBRAMANIAN</h1>
-                <h2>Left Arm Spinner & Right Hand Batsman</h2>
-                <div class="contact-info">
-                    <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu, India</p>
-                    <p><i class="fas fa-phone"></i> +91 89399 15512</p>
-                </div>
-            </div>
-            <div class="cricket-ball">
-                <div class="seam"></div>
-            </div>
-        </div>
-    </header>
-
-    <section class="highlights">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-trophy"></i> Key Highlights</h2>
-            <div class="highlights-container">
-                <div class="highlight-card">
-                    <div class="highlight-icon"><i class="fas fa-medal"></i></div>
-                    <p>Selected to National Cricket Academy Twice</p>
-                </div>
-                <div class="highlight-card">
-                    <div class="highlight-icon"><i class="fas fa-user-friends"></i></div>
-                    <p>Represented Tamil Nadu State in Under 23 category</p>
-                </div>
-                <div class="highlight-card">
-                    <div class="highlight-icon"><i class="fas fa-shield-alt"></i></div>
-                    <p>Represented Tamil Nadu State in both Under 19 and Under 16</p>
-                </div>
-                <div class="highlight-card">
-                    <div class="highlight-icon"><i class="fas fa-futbol"></i></div>
-                    <p>Representing Lyca Kovai Kings team in TNPL 2025-26</p>
-                </div>
-                <div class="highlight-card">
-                    <div class="highlight-icon"><i class="fas fa-award"></i></div>
-                    <p>TNCA - Raman Award for Deserving Young Cricketer (2022)</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="cricket-background">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-info-circle"></i> Cricket Background</h2>
-            <div class="background-content">
-                <div class="specialization">
-                    <h3>Primary Specialization</h3>
-                    <p>Left Arm Spinner & Right Hand Batsman</p>
-                </div>
-                
-                <div class="representation">
-                    <h3>National Representation</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2021 - 2022</h4>
-                                <p>National Cricket Academy (NCA) - Under 19</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2018 - 2019</h4>
-                                <p>National Cricket Academy (NCA) - Under 16</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <h3>State Representation</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2023 - 2024</h4>
-                                <p>Tamil Nadu Cricket Association (TNCA) - Under 23</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2022 - 2023</h4>
-                                <p>Represented Madras University in All India Trophy</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2021 - 2022</h4>
-                                <p>Tamil Nadu Cricket Association (TNCA) - Under 19</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2019 - 2020</h4>
-                                <p>Tamil Nadu Cricket Association (TNCA) - Under 19</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2018 - 2019</h4>
-                                <p>Tamil Nadu Cricket Association (TNCA) - Under 16</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <h3>Club Representation</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2023 - 2024</h4>
-                                <p>Grand Slam (IC) - 1st Division League</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2022 - 2023</h4>
-                                <p>UFCC (IC) - 1st Division League</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2022 - 2023</h4>
-                                <p>Madras Cricket Club (MCC) - 1st Division League</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2021 - 2022</h4>
-                                <p>Indian Overseas Bank (IOB) - 1st Division League</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>2018 - 2020</h4>
-                                <p>Port Trust - 4th Division League</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="performance">
-        <div class="container">
-            <h2 class="section-title"><i class="fas fa-chart-line"></i> Performance Stats</h2>
+    <script>
+        // Smooth scrolling and active navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        const sections = document.querySelectorAll("section");
+        const navLi = document.querySelectorAll(".nav ul li a");
+        window.onscroll = () => {
+            var current = "";
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 60) {
+                    current = section.getAttribute("id");
+                }
+            });
             
-            <div class="performance-tabs">
-                <button class="tab-btn active" data-tab="state">State Tournaments</button>
-                <button class="tab-btn" data-tab="league">League Tournaments</button>
-            </div>
-            
-            <div class="performance-content">
-                <div class="tab-content active" id="state-content">
-                    <div class="stats-container">
-                        <div class="stats-card">
-                            <div class="stats-year">2023 - 2024</div>
-                            <div class="stats-tournament">Under 23 Men's One Day</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">4</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">8</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2021 - 2022</div>
-                            <div class="stats-tournament">Cooch Behar Trophy (BCCI) - Under 19</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">5</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">20</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                            <div class="stats-achievement">Got Selected for NCA</div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2019 - 2020</div>
-                            <div class="stats-tournament">Cooch Behar Trophy (BCCI) - Under 19</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">2</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">6</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2019 - 2020</div>
-                            <div class="stats-tournament">Vinoo Mankad Trophy (BCCI) - ODI</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">7</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">7</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2018 - 2019</div>
-                            <div class="stats-tournament">Vijay Merchant Trophy (BCCI) - Under 16</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">7</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">40</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                            <div class="stats-achievement">2nd Highest Wicket taker in the tournament</div>
-                            <div class="stats-achievement">Got Selected for NCA</div>
-                        </div>
-
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2018 - 2019</div>
-                            <div class="stats-tournament">South Zone and Inter Zone tournament - Under 16</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">6</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">12</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="tab-content" id="league-content">
-                    <div class="stats-container">
-                        <div class="stats-card">
-                            <div class="stats-year">2023 - 2024</div>
-                            <div class="stats-tournament">1st Division League, TNCA (UFCC)</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">10</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">39</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                            <div class="stats-achievement">1 Six Wickets Haul</div>
-                            <div class="stats-achievement">1 Five Wickets Haul</div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2022 - 2023</div>
-                            <div class="stats-tournament">1st Division League, TNCA (MCC)</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">8</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">29</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                            <div class="stats-achievement">1 Seven Wickets Haul</div>
-                            <div class="stats-achievement">1 Five Wickets Haul</div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2021 - 2022</div>
-                            <div class="stats-tournament">1st Division League, TNCA (IOB)</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">2</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">3</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                            <div class="stats-achievement">Played only 2 games due to state matches</div>
-                        </div>
-                        
-                        <div class="stats-card">
-                            <div class="stats-year">2018 - 2020</div>
-                            <div class="stats-tournament">4th Division League, TNCA (Port Trust)</div>
-                            <div class="stats-detail">
-                                <div class="stat">
-                                    <span class="stat-value">8</span>
-                                    <span class="stat-label">Matches</span>
-                                </div>
-                                <div class="stat">
-                                    <span class="stat-value">26</span>
-                                    <span class="stat-label">Wickets</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Aaditya Balasubramanian. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="main.js"></script>
+            navLi.forEach((li) => {
+                li.classList.remove("active");
+                if (li.getAttribute("href").includes(current)) {
+                    li.classList.add("active");
+                }
+            });
+        };
+    </script>
 </body>
 </html>
